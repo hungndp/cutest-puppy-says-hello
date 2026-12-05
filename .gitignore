@@ -1,0 +1,11 @@
+# Kit + working notes (never committed to the entry repo)
+kit.tar.gz
+*-kit/
+requirements.json
+comp.json
+GRADE-*.md
+BUILD-NOTES.md
+TOP-SHAPE.md
+criteria.txt
+entry-v*.png
+out/
